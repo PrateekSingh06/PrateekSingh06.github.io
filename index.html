@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Prateek Singh | Portfolio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
@@ -37,7 +36,6 @@ body {
 }
 
 /* NAVBAR */
-
 header {
     background: rgba(16,30,49,0.96);
     position: sticky;
@@ -76,7 +74,6 @@ nav {
 }
 
 /* HERO */
-
 .hero {
     min-height: 88vh;
     display: flex;
@@ -142,7 +139,6 @@ nav {
 }
 
 /* BUTTONS */
-
 .buttons {
     margin-top: 30px;
     display: flex;
@@ -173,7 +169,6 @@ nav {
 }
 
 /* COMMON SECTION */
-
 section {
     padding: 85px 0;
 }
@@ -192,7 +187,6 @@ section {
 }
 
 /* ABOUT */
-
 .about-box {
     background: var(--dark);
     padding: 30px;
@@ -206,7 +200,6 @@ section {
 }
 
 /* SKILLS */
-
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(4,1fr);
@@ -238,7 +231,6 @@ section {
 }
 
 /* PROJECTS */
-
 .project-grid {
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -281,7 +273,6 @@ section {
 }
 
 /* EDUCATION */
-
 .education-box {
     background: var(--dark);
     padding: 30px;
@@ -298,7 +289,6 @@ section {
 }
 
 /* CONTACT */
-
 .contact-box {
     background: var(--dark);
     padding: 35px;
@@ -318,7 +308,6 @@ section {
 }
 
 /* FOOTER */
-
 footer {
     background: var(--dark);
     text-align: center;
@@ -327,7 +316,6 @@ footer {
 }
 
 /* ANIMATIONS */
-
 .reveal {
     animation: appear 1s ease both;
 }
@@ -344,7 +332,6 @@ footer {
 }
 
 /* MOBILE */
-
 @media(max-width:850px) {
     .hero {
         flex-direction: column-reverse;
@@ -405,7 +392,6 @@ footer {
 <header>
 <nav class="container">
     <div class="logo">Prateek.</div>
-
     <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -418,11 +404,9 @@ footer {
 </header>
 
 <!-- HOME -->
-
 <section class="container hero" id="home">
 
     <div class="hero-content reveal">
-
         <small>WELCOME TO MY PORTFOLIO</small>
 
         <h1>Hi, I'm <span>Prateek Singh</span></h1>
@@ -438,25 +422,20 @@ footer {
 
         <div class="buttons">
             <a href="#projects" class="btn">Explore Projects</a>
-
-            <a href="#contact" class="btn btn-outline">
-                Contact Me
-            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
-
     </div>
 
     <div class="profile">
-        <img src="passport%20size%20photo.jpeg" alt="Prateek Singh">
+        <!-- UPDATED PHOTO PATH -->
+        <img src="./profile.jpeg" alt="Prateek Singh" loading="eager">
     </div>
 
 </section>
 
 <!-- ABOUT -->
-
 <section id="about">
 <div class="container">
-
     <h2 class="section-title">About Me</h2>
 
     <div class="about-box">
@@ -476,22 +455,18 @@ footer {
             and become a skilled software developer.
         </p>
     </div>
-
 </div>
 </section>
 
 <!-- SKILLS -->
-
 <section id="skills">
 <div class="container">
-
     <h2 class="section-title">My Skills</h2>
     <p class="section-subtitle">
         Technologies and tools I am learning and working with.
     </p>
 
     <div class="skills-grid">
-
         <div class="skill-card">
             <h3>Python</h3>
             <p>Programming Fundamentals</p>
@@ -531,16 +506,13 @@ footer {
             <h3>GitHub</h3>
             <p>Version Control</p>
         </div>
-
     </div>
 </div>
 </section>
 
 <!-- PROJECTS -->
-
 <section id="projects">
 <div class="container">
-
     <h2 class="section-title">My Projects</h2>
 
     <p class="section-subtitle">
@@ -551,13 +523,11 @@ footer {
 
         <div class="project-card">
             <h3>Bus Reservation System</h3>
-
             <p>
                 A web-based bus reservation project featuring
                 bus listings, seat selection and booking interfaces.
                 Developed to understand web development concepts.
             </p>
-
             <a href="https://github.com/PrateekSingh06/bus-reservation-system"
                target="_blank">
                 View Project →
@@ -566,13 +536,11 @@ footer {
 
         <div class="project-card">
             <h3>CyberShield AI</h3>
-
             <p>
                 A cybersecurity-focused application using
                 Python, Flask and SQLite, exploring login
                 functionality and incident management.
             </p>
-
             <a href="https://github.com/PrateekSingh06"
                target="_blank">
                 View GitHub →
@@ -581,13 +549,11 @@ footer {
 
         <div class="project-card">
             <h3>AI QA Test Case Generator</h3>
-
             <p>
                 A Python-based project exploring automated
                 software test case generation with a
                 Streamlit-based interface.
             </p>
-
             <a href="https://github.com/PrateekSingh06"
                target="_blank">
                 View GitHub →
@@ -599,36 +565,25 @@ footer {
 </section>
 
 <!-- EDUCATION -->
-
 <section id="education">
 <div class="container">
-
     <h2 class="section-title">Education</h2>
 
     <div class="education-box">
-
         <h3>Bachelor of Computer Applications (BCA)</h3>
-
         <p>Graphic Era Hill University</p>
-
         <p>Currently Pursuing</p>
-
         <p>Uttarakhand, India</p>
-
     </div>
-
 </div>
 </section>
 
 <!-- CONTACT -->
-
 <section id="contact">
 <div class="container">
-
     <h2 class="section-title">Contact Me</h2>
 
     <div class="contact-box">
-
         <p>
             <strong>Email:</strong>
             <a href="mailto:prateeksingh25092000.ukd@gmail.com">
@@ -657,7 +612,6 @@ footer {
                 Send Me an Email
             </a>
         </div>
-
     </div>
 </div>
 </section>
